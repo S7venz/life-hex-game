@@ -1,0 +1,106 @@
+html, body {
+	height: 100%; margin: 0;
+	background-repeat: no-repeat;
+	overflow: hidden;
+}
+
+body {
+	background: linear-gradient(to bottom, #FFB6C1, #ADD8E6);
+	display: flex;
+	flex-direction: column;
+}
+.slider {
+	appearance: none;
+	-webkit-appearance: none;
+	width: 100%;
+	height: 10px;
+	border-radius: 5px;
+	background: rgba(255, 182, 193,0.5);
+	outline: none;
+	opacity: 0.7;
+	-webkit-transition: .2s;
+	transition: opacity .2s;
+}
+.slider::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 20px;
+	height: 20px;
+	border-radius: 50%;
+	background: #88baca;
+	cursor: pointer;
+}
+
+.slider::-moz-range-thumb {
+	width: 25px;
+	height: 25px;
+	border-radius: 50%;
+	background: #04AA6D;
+	cursor: pointer;
+}
+
+label {
+	font-weight: bold;
+}
+
+.number div {
+	display: flex; align-items: center; margin-bottom: 10px;
+}
+
+.number div span {
+	font-weight: bold; margin-right: 10px; width: 130px;
+}
+
+.number div input {
+	height: 28px; width: 30px; text-align: center; font-size: 14px; border: 1px solid #ddd; border-radius: 4px; margin-right: 5px;
+}
+
+.number div .minus, .number div .plus {
+	width: 24px; height: 28px; background: #f2f2f2; border-radius: 4px; border: 1px solid #ddd; line-height: 28px; text-align: center; cursor: pointer; user-select: none;
+}
+
+.hexagone {
+	transition: fill .2s ease;
+}
+
+.hexagone:hover {
+	fill:rgba(186, 163, 255,0.4);
+}
+
+.underline {
+	text-decoration: underline;
+}
+
+#hexagonColorPicker {
+	width: 50px;  
+	height: 50px;
+	background-color: red;
+	clip-path: polygon(50% 0%, 100% 25%, 100% 75%, 50% 100%, 0% 75%, 0% 25%); 
+	display: flex; 
+	justify-content: center; 
+	align-items: center; 
+  }
+
+.sp-choose, .sp-cancel {
+	border-radius: 10px;
+	padding: 8px 15px;
+	font-size: 14px;
+	color: #333;
+	background-color: #fff;
+	border: 1px solid #ddd;
+	box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+	cursor: pointer;
+  }
+  
+  .sp-choose:hover, .sp-cancel:hover {
+	background-color: #f0f0f0;
+  }
+
+#baseCont {
+    flex: 1; /* Cela permettra à ce div de se développer et de prendre tout l'espace disponible */
+    overflow: auto; /* Ajoutez un défilement si le contenu dépasse la hauteur */
+}
+
+.footer {
+    flex-shrink: 0; 
+}
