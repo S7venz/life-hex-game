@@ -69,11 +69,11 @@
 - `DEATH_PCT`: [0, 0.05, 0.1, 0.2, 0.3] Chance de mourir par tour en fonction de l'age
 - `DEATH_PCT_STEP`: 10 // Différence d'âge d'une tranche à l'autre
 
-## Hors-sujet
-
-- Vous trouverez à la racine du dossier une vidéo qui montre que le jeu marche correctement et qu'il n'y a aucune erreur dans la console. (les consoles logs étaient retirés seulement pour la vidéo)
-
 ## Auteurs
 
 - OZBEK Cengizhan L2 INFO Groupe A
 - DURAND Elliot L2 INFO Groupe A
+
+## Note additionnel
+
+- Ce projet a été réalisé en 2023 en étant débutant et le code n'a pas été modifié depuis.
